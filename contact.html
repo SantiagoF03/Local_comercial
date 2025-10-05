@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - El Rincón de los Libros</title>
+    <link rel="stylesheet" href="bookstore.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo El Rincón de los Libros" style="height:40px;">
+            El Rincón de los Libros
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="about.html">Nosotros</a></li>
+                <li><a href="products.html">Productos</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="section">
+            <h2 class="section-title">Ubicación & Contacto</h2>
+            <div class="contact">
+                <p>Encuéntranos dentro de la Galería Central, Local 12. Nos encantará recibirte.</p>
+                <ul class="contact-info">
+                    <li><strong>Dirección:</strong> Galería Central, Local 12 - Buenos Aires</li>
+                    <li><strong>Teléfono:</strong> (011) 1234-5678</li>
+                    <li><strong>Email:</strong> info@rincondelibros.com</li>
+                    <li><strong>Instagram:</strong> @rincondelibros</li>
+                </ul>
+            </div>
+            <!-- Formulario de contacto -->
+            <form action="mailto:info@rincondelibros.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..."></textarea>
+                </div>
+                <button type="submit" class="button">Enviar</button>
+                <button type="reset" class="button">Limpiar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>El Rincón de los Libros — 2025</p>
+    </footer>
+</body>
+</html>
